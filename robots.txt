@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://VOTRE-SITE/sitemap.xml
+Sitemap: https://microintern-tn.netlify.app/sitemap.xml
